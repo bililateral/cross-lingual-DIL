@@ -2,20 +2,32 @@
 
 ## 当前工作
 
-11 月 20 日 13:47:35（北京时间）清理后只读复核，中文六方法已完成 10/54 条，3 条运行中、41 条待派、0 失败。11 月 19 日 VendorLink FIT12 四组已完成训练、盲评分及开发分析，19:45:23 完成权重清理。英文共享前馈候选已完成模型 CPU 核验与分阶段调度核验。若中文三路持续，预计 11 月 26 日下午可安排英文 GPU 核验，实际以中文整批结算、相关进程退出和资源释放为准。[13:47 派发现场](../reports/maintenance/20261120/targeted_cleanup.json) · [11:34 排期依据](../reports/documentation/20261118/h_history_benchmark/start/progress_20261120_113447.json) · [英文完成回执](../reports/documentation/20261118/vendorlink_market_training/result/completion.json) · [权重清理](../reports/maintenance/20261119/vendorlink_market_weights/receipt.json) · [英文 CPU 回执](../reports/documentation/20261119/vendorlink_shared_ffn/cpu01/result.json) · [计划](RESEARCH_PLAN.md)
+以下时点均为北京时间。中文六方法由原控制器接续。英文共享前馈候选等中文整批结算、相关进程退出及实际资源释放后做单进程合成 GPU 核验。[现行合同](CURRENT_EXPERIMENT_DESIGN.md#当前合同入口) · [下一步与条件](RESEARCH_PLAN.md)
+
+### 中文 trial3 H 与五基线的共同确认
+
+11 月 20 日 **14:06:32**，Linux 派发账为 `RUNNING`。54 条轨迹中，10 条有首试成功且已释放的回执，3 条运行，41 条待派，0 失败，OOM 恢复槽为空。原控制器 PID 1072885 和下表三个 worker 的属主、完整命令、工作目录及内核启动身份均与原回执相符。正式门及其绑定的 54 份生产来源逐件通过大小和 SHA256 核对。[派发、进程与费用现场](../reports/documentation/20261118/h_history_benchmark/start/progress_20261120_140632.json) · [原启动身份](../reports/documentation/20261118/h_history_benchmark/start/armed.json) · [正式门](../reports/documentation/20261118/h_history_benchmark/start/formal_gate.json)
+
+| 运行中的 ABC 轨迹 | PID | 最近一次原生更新记录 |
+|---|---:|---|
+| L²R，seed 4 | 1200064 | 第 2 域，累计 528/864 |
+| L²R，seed 5 | 1276547 | 第 2 域，累计 360/864 |
+| 完整 H，seed 6 | 1370845 | 第 3 域，累计 720/864 |
+
+累计账已结算 31 小时 28 分 41 秒，其中训练 31 小时 24 分 44 秒、辅助 190 秒、既有 GPU 核验 47 秒。三个在跑 worker 已历约 31 小时 27 分 27 秒，另列待结费用估计。三槽完整单次时限合计 98 任务小时。总预算 720 任务小时，其中训练 700。RTX 5090 的计算进程表仅有这三个 worker，整卡空闲 8,767 MiB，利用率 89%，三槽显存承诺合计 30.75 GiB。可用内存 232.9 GiB，项目文件系统可用 521.2 GiB。[现场账与资源](../reports/documentation/20261118/h_history_benchmark/start/progress_20261120_140632.json)
+
+按本批五个短方法的成功用时、同顺序同 seed 的历史 L²R 用时及实际领取顺序，三槽持续且无故障或额外等待时，训练估计还需 137.9 小时，总工期约 158.9 小时，中心时点为 11 月 26 日 08:01。用 L²R 历史最快、最慢用时分别排队，训练结束时点为 11 月 25 日 21:31 至 26 日 21:41。串行评分参考 5.11 小时，生成、分析和释放仍占用额外时间。原控制器负责完整训练后的生成、盲评与分析。[本次排期依据](../reports/documentation/20261118/h_history_benchmark/start/progress_20261120_140632.json) · [范围与开放条件](../reports/documentation/20261118/h_history_benchmark/scope.zh.md) · [接续授权](../reports/documentation/20261118/h_history_benchmark/start/authorization.zh.md)
+
+11 月 19 日 VendorLink 整批完成并结算释放后，中文原监听于 17:09:01 核准资源。17:09:17，ABC／seed 4 的 trial3 H 产生第一笔原生优化更新，同一进程留证、删除 Linux 一次性副本并继续派工。生产版本为 `e1219ac0`。[前序释放](../reports/documentation/20261118/h_history_benchmark/start/ready.json) · [首笔更新](../reports/documentation/20261118/h_history_benchmark/start/first_update.json) · [自删回执](../reports/documentation/20261118/h_history_benchmark/start/waiter_deleted.json) · [首日晚间观测](../reports/documentation/20261118/h_history_benchmark/start/progress_20261119_202205.json)
 
 ### VendorLink账号监督共同评价
 
-- **VendorLink FIT12 共享前馈候选已完成模型 CPU 核验、原实现外审和分阶段调度接线。** H_SEQ、H_ER、H_full 各 12 次合成更新、各九格重载一致。旧标签和出生评分都能更新最后一个 BERT 块的共享前馈参数。两套适配器与六群历史封装实测 829,323 字节。已回收网页原文并逐项主审。中文六方法整批释放后做合成 GPU 核验。分步入口按 H_SEQ → H_ER → H_full 各三条派发，各组齐三才盲评、整组评分齐备才开放，通过既定门才继续。只复用上一批 V_SET／V_CLS。15 个合成情形已核实，修后训练与盲评分均只读前组放行状态。正式英文训练待用户审阅后决定。[调度实测与主审补充](../reports/documentation/20261119/vendorlink_shared_ffn/dispatch/report.zh.md) · [外审与处置](../reports/documentation/20261119/vendorlink_shared_ffn/review/primary_disposition.zh.md) · [范围](../reports/documentation/20261119/vendorlink_shared_ffn/scope.zh.md) · [CPU 实测](../reports/documentation/20261119/vendorlink_shared_ffn/report.zh.md)
+- **共享前馈候选已完成模型 CPU 核验、原实现外审与主审、分阶段调度核验。** 11 月 20 日 14:09:56，Linux 两处部署中，模型 CPU 核验的 17/17 份源码、分阶段核验的 18/18 份源码均与各自来源清单逐件相符。已定位两处原始回执和固定九任务清单。三臂各 12 次合成更新、九格重载一致，六群和两套适配器封装实测 829,323 字节。分阶段入口已核实 15 个合成情形，正式次序为 H_SEQ → H_ER → H_full，各组三个 seed 齐备才盲评，整组评分齐备才按合同开放。下一项是中文释放后的单进程合成 CUDA 核验，正式训练待用户审阅核验、费用及审查处置后决定。[双端来源核对](../reports/documentation/20261119/vendorlink_shared_ffn/source_observation_20261120.json) · [CPU 实测](../reports/documentation/20261119/vendorlink_shared_ffn/report.zh.md) · [原实现主审及 CUDA 核验要求](../reports/documentation/20261119/vendorlink_shared_ffn/review/primary_disposition.zh.md) · [分阶段实测](../reports/documentation/20261119/vendorlink_shared_ffn/dispatch/report.zh.md)
 - **VendorLink FIT12 市场适配器四组已完成。** 17:08:26 整批开放 dev，12/12 条首试成功，confirm 继续封存。对同结构 ER，Full 平均少忘 0.8861 pp、旧域最终高 0.3376 pp，均低于预定 2 pp。AlphaBay 最终低 0.1528 pp、Dream 最终高 0.8280 pp。Dream 净学 0.3326 pp，Agora 净学 5.0317 pp。对外部 V_SET 的旧域优势成立，完整外部门因 Dream 取得保护未过，正式裁决 `full_application=false`。结果外审全文已回收，主执行者逐项闭合。本批按开发结果结案。正式端点、共享编码器及非空适配器已清理，保留聚合指标、预测矩阵及六群记忆。[权重保管回执](../reports/maintenance/20261119/vendorlink_market_weights/receipt.json) · [实测分析](../reports/documentation/20261118/vendorlink_market_training/result/report.zh.md) · [原生裁决](../reports/documentation/20261118/vendorlink_market_training/result/decision.json) · [来源及运行核对](../reports/documentation/20261118/vendorlink_market_training/result/check.json) · [结果主审](../reports/documentation/20261118/vendorlink_market_training/result/review/primary_disposition.zh.md)
 - **上一批单一 β 探针已结案。** 降低 β 后 Dream 初学改善，AlphaBay 最终退步，旧域分别不退步的联合条件仍为 false。11 月 17 日 10:19 的回执确认训练、盲评分和分析完整、控制器退出，dev 已整批开放，confirm 仍封存。追加训练或开放 confirm 需要新的具体决定。[合同](../reports/documentation/20261113/vendorlink_beta_quarter/scope.zh.md) · [完成观测](../reports/documentation/20261113/vendorlink_beta_quarter/result/observation.json) · [结果与适用范围](../reports/documentation/20261113/vendorlink_beta_quarter/result/report.zh.md)
 - 追溯运行时，11 月 17 日 00:11 的作业已用[迁移身份及门绑定](../reports/documentation/20261116/h_ablation_result/recovery/state/beta_handover.json)，根启动文件当时已属历史。该时点的进程和 worker 核对见[原始现场观测](../reports/documentation/20261117/handoff_sync/beta_observation.json)。
 
 ### 历史权重版H主实验消融
-
-**中文六方法正在三路训练。** 11 月 20 日 13:47:35，Linux 原生派发账仍为 RUNNING，清理前后控制器和三个 worker 的内核启动标识一致。控制器 1072885 和首试 worker 1200064、1276547、1370845 的项目工作目录和内核启动标识已核实，分别运行 ABC／seed 4 L²R、seed 5 L²R 和 seed 6 H。以下更新计数、已结算费用和排期依据为 11:34:47 的留存观测。11 月 20 日 11:34:47，原控制器 PID 1072885 和三个首试 worker 的属主、命令、工作目录与内核身份吻合。ABC 的 seed 4、5 各完成除 L²R 外的五条。两条 L²R 最新日志分别为 480/864 和 289/864 次更新，均已进入第二阶段。seed 5 的 FOREVER 释放后，同一槽已开始 seed 6 的 H 并记录第一笔更新。41 条待派，零失败，无 OOM 或预算停派。训练已结算 31 小时 24 分 44 秒。按现场领取顺序、五个短方法本批成功计时和 L²R 同顺序同 seed 的历史计时，三路持续时估计还需约 140 小时训练，至 11 月 26 日 08 时左右。训练结束后再生成、盲评新 120 群并分析，串行确认参考耗时 5.11 小时。预算 720 累计任务小时，其中训练 700 小时。[13:47 现场核对](../reports/maintenance/20261120/targeted_cleanup.json) · [11:34 训练计数、费用及排期依据](../reports/documentation/20261118/h_history_benchmark/start/progress_20261120_113447.json) · [09:50 生产来源核对](../reports/documentation/20261118/h_history_benchmark/start/progress_20261120_095003.json) · [正式门](../reports/documentation/20261118/h_history_benchmark/start/formal_gate.json)
-
-11 月 19 日 VendorLink 整批完成并结算释放后，中文原监听于 17:09:01 核准资源。17:09:17，ABC／seed 4 的 trial3 H 产生第一笔原生优化更新，同一进程留证、删除 Linux 一次性副本并继续派工。生产版本为 `e1219ac0`。[前序释放](../reports/documentation/20261118/h_history_benchmark/start/ready.json) · [首笔更新](../reports/documentation/20261118/h_history_benchmark/start/first_update.json) · [自删回执](../reports/documentation/20261118/h_history_benchmark/start/waiter_deleted.json) · [首日晚间观测](../reports/documentation/20261118/h_history_benchmark/start/progress_20261119_202205.json)
 
 11 月 16 日，八配置消融完成。Full 相对 ER 的旧域末态和遗忘改善，平均取得能力的点值保护微负，原联合验收为 false。结果外审及 18 项主审处置已结案，本批后续只需按保存结果解释。[实测报告](../reports/documentation/20261116/h_ablation_result/result/report.zh.md) · [结果主审](../reports/documentation/20261116/h_ablation_result/result/review/primary_disposition.zh.md)
 
@@ -29,7 +41,7 @@ Evolution 以 [STOP_LEARNING](../reports/documentation/20261108/evolution_regist
 
 11 月 20 日双端定向清理已完成，删除 141 个路径。中文活跃批次、英文待做 CUDA 核验和原始证据继续保管。大清理周期为 11 月 20 日至 12 月 5 日。[当轮清理回执](../reports/maintenance/20261120/targeted_cleanup.json) · [恢复入口](STORAGE.zh.md#2026-11-20-双端定向清理与恢复)
 
-11 月 17 日获准清理的训练权重已删除。复核优先使用保存的实测结果、日志和原回执。指标汇总中的中文 H 公式展示与实测报告分别引用。具体文件、公式来源和清理周期见[当前保管](STORAGE.zh.md#2026-11-17-linux剩余训练权重清理后的当前保管)及[展示来源](STORAGE.zh.md#2026-11-17-当前展示文件与同步索引)。最近一批获准推送在 11 月 18 日交付至 `c73c5f6e`，其中包括英语队列启动与进度。中文新比较按本次提交范围保管。
+11 月 20 日最近一批获准推送的 24 条提交已交付至 `eff5cbc2`。接手时 Windows HEAD 与实际远端同名分支一致，工作区干净。本次接手记录按后续本地提交保管。11 月 17 日已删训练权重的复核依据为保存的实测结果、日志和原回执。指标汇总中的中文 H 公式展示与实测报告各有出处。[本批 Git 交付](STORAGE.zh.md#2026-11-20-双端定向清理与恢复) · [权重保管](STORAGE.zh.md#2026-11-17-linux剩余训练权重清理后的当前保管) · [展示来源](STORAGE.zh.md#2026-11-17-当前展示文件与同步索引)
 
 ## 近期执行与审查历史
 

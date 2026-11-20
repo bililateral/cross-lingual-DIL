@@ -4,13 +4,15 @@
 
 ## 中文 trial3 H 与五基线的共同确认
 
-中文六方法已自动开训并完成一次性脚本自删。沿原控制器接续 54 条队列，收尾先核对全批成功回执、端点和累计费用。本批生产工作区和盲评依赖已按本轮清理范围保管。162 个端点齐备后在新 120 群上整批盲评，报告五个预定配对的旧域末态、遗忘、初学和新域表现。累计预算 720 小时。[首笔更新](../reports/documentation/20261118/h_history_benchmark/start/first_update.json) · [中文正式门](../reports/documentation/20261118/h_history_benchmark/start/formal_gate.json) · [当前交接](AI_RESEARCH_HANDOFF.zh.md#当前工作)
+沿原控制器接续 54 条轨迹。首次局部 CUDA OOM 按轨迹身份保留首败与费用，原槽在进程退出、显存释放且预算允许后最多重试一次，健康槽继续领取其他轨迹。训练收尾先核对 54 个不同身份的成功回执、162 个端点及训练结算。随后原队列生成一次共同的新 120 群，完成 324 格的 raw、stage-cal、first-cal 盲评分。核齐全部身份、群序、校准和摘要后一次读取 pairs，owners 持续封存。原账按 720 累计任务小时结算，其中训练 700 小时。[合同与故障处置](../reports/documentation/20261118/h_history_benchmark/scope.zh.md) · [正式门](../reports/documentation/20261118/h_history_benchmark/start/formal_gate.json)
+
+按 raw MAP 对每个基线列出 H 减基线的九个同顺序、同 seed 差值和均值。并列报告两旧域最终 O、遗忘 F、两旧域取得 A_acq、第二和第三域取得 N、第三域最终 Z 及三域最终均值，保留全部正、零、负差。整批结束后核实末笔结算与进程释放，再判断英文 CUDA 核验的准入。[预定分析口径](../reports/documentation/20261118/h_history_benchmark/scope.zh.md#一批新群与一次开放) · [现场与排期](AI_RESEARCH_HANDOFF.zh.md#中文-trial3-h-与五基线的共同确认)
 
 ## VendorLink账号监督：FIT12共同协议后续
 
 四组训练、开发评价、结果外审及主审已结案。撰写结果时分别引用同结构 ER、SEQ、外部两读取器和预指定的原无适配器 ER。Dream 同时报告取得、遗忘与末态。该批没有待接续训练或确认。[实测分析](../reports/documentation/20261118/vendorlink_market_training/result/report.zh.md) · [结果主审](../reports/documentation/20261118/vendorlink_market_training/result/review/primary_disposition.zh.md)
 
-11 月 19 日，用户准许先接入最后一个 BERT 块的共享前馈层。合成 CPU 核验与外审主审已完成。中文六方法整批结算、相关进程退出并实测释放资源后，复核合成入口和候选来源绑定，做单进程合成 GPU 核验并回收结果和费用。用户看完核验结果后决定是否开训。分阶段调度及已保存的 V_SET／V_CLS 引用已接通并经合成回执核验。若用户批准正式训练，用独立正式门绑定本次九条清单、候选 CUDA 资格和已用费用，先运行 H_SEQ 的三个固定 seed，再按新学习和遗忘门依次决定是否进入 ER、Full。[分组实测及下一步](../reports/documentation/20261119/vendorlink_shared_ffn/dispatch/report.zh.md) · [外审与正式入口条件](../reports/documentation/20261119/vendorlink_shared_ffn/review/primary_disposition.zh.md) · [本轮范围](../reports/documentation/20261119/vendorlink_shared_ffn/scope.zh.md) · [四组开发实测](../reports/documentation/20261118/vendorlink_market_training/result/report.zh.md)
+共享前馈候选的合成 CPU 核验、实现外审与主审、分阶段调度核验已完成。中文整批结算、控制器及相关 worker 退出后，实查 GPU、RAM 和并存作业承诺，再用单进程合成 CUDA 核验合法最大群（44 条记录、88 路 256-token 输入）、两条旧损失的反向重算、端点恢复、历史封装及整 PID 显存峰值。回收实测、费用，按具体材料许可完成适用审查和独立处置，交用户决定是否正式开训。若获批准，由独立正式门绑定九条身份、候选 CUDA 资格和已用费用，依次按 H_SEQ、H_ER、H_full 各三条的完整性与科学门接续。外部 V_SET、V_CLS 沿用上批已开放聚合。[候选及限定核验](../reports/documentation/20261119/vendorlink_shared_ffn/scope.zh.md) · [原实现主审](../reports/documentation/20261119/vendorlink_shared_ffn/review/primary_disposition.zh.md) · [分阶段合同](../reports/documentation/20261119/vendorlink_shared_ffn/dispatch/scope.zh.md)
 
 已结案的四组合同要求 Full 相对同结构 ER 的少忘与旧域末态增益各至少 2 个百分点，并同时通过两旧域末态及新域取得、净学习和稳定性保护。遗忘压力、Full 对 H_SEQ 的保持和外部 VendorLink 两读取器分别判断。按训练 111 h、核验与评分 5 h、辅助 4 h 分桶。confirm 保持封存。[冻结比较、顺序和开训排程](../reports/documentation/20261118/vendorlink_market_training/proposal.zh.md)
 

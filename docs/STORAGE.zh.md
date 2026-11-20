@@ -6,7 +6,11 @@ Windows 删除 26 份已结束审查的送审输入 ZIP 和 5 份已结束核验
 
 按回执中的 commit:path 恢复送审输入包和一次性源码。各缓存对应源码保留原位。正式审查原文、主审、原始通过／失败回执及根 tests 回归继续保管。中文控制器和三个 worker 的启动身份在 13:47:35（北京时间）删除前后一致，英文共享前馈候选的待做 CUDA 核验依赖继续保管。历史清单保留当时身份。本次属于定向清理，沿本文件的大清理周期。
 
+11 月 20 日已将当时分支上从 `c73c5f6e` 之后的 24 条提交交付至 `eff5cbc2201215e7f9a2debdd078035bd7311c4d`。本次接手在 Windows 只读核对，实际 `origin` 为 `https://github.com/bililateral/cross-lingual-DIL.git`，`git ls-remote` 查询的 `refs/heads/method/step27-english-pretrained-synthetic-adaptation` 与接手时本地 HEAD 相同，工作区干净。此批涵盖双端定向清理回执和六份项目文档。[当次 Git 决定](RESEARCH_DISCUSSION.zh.md#2026-11-20-接手续行与既有推送范围)
+
 ## 2026-11-19 VendorLink 共享前馈层合成核验
+
+Linux 模型 CPU 核验和末次分阶段调度核验的原始回执分别位于候选目录的 `cpu01/evidence/` 与 `dispatch/cpu02/evidence/`，源码在各自的 `scripts/` 下。Windows 的相应回执位于 `cpu01/` 与 `dispatch/cpu02/`。两端的逐件身份及九条任务清单见[11 月 20 日来源核对](../reports/documentation/20261119/vendorlink_shared_ffn/source_observation_20261120.json)。
 
 分阶段派发的两次原始回执、计时及部署来源存放在同一候选的 `dispatch/cpu01`、`dispatch/cpu02`。最终 18 份源码、单核核验程序、引用及固定九任务逐件核对，具名小回执已回传 Windows。合成队列和模拟开发矩阵随临时目录回收。上一批 V 只引用已开放聚合，正式模型保管仍沿原清理回执。[最终来源](../reports/documentation/20261119/vendorlink_shared_ffn/dispatch/cpu02/sources.json) · [九任务](../reports/documentation/20261119/vendorlink_shared_ffn/dispatch/cpu02/tasks.json) · [逐案回执](../reports/documentation/20261119/vendorlink_shared_ffn/dispatch/cpu02/result.json)
 
