@@ -1,0 +1,137 @@
+{
+  "observed": "2026-11-25T11:00:16+08:00",
+  "pending_gate": {
+    "path": "/home/yongpeng/cross-lingual/reports/documentation/20261119/vendorlink_shared_ffn/formal/gate.pending.json",
+    "sha256": "d9f339782ba1d17d5ac0ca21543af967ced1b365cb15bfe1994916816336eead",
+    "bytes": 14035
+  },
+  "listener": {
+    "pid": 3632222,
+    "owner": "yongpeng",
+    "cwd": "/home/yongpeng/cross-lingual/reports/documentation/20261119/vendorlink_shared_ffn/formal/workspace",
+    "command": [
+      "/home/yongpeng/miniconda3/envs/py310/bin/python",
+      "-B",
+      "-u",
+      "/home/yongpeng/cross-lingual/reports/documentation/20261119/vendorlink_shared_ffn/formal/workspace/scripts/once_wait.py",
+      "--pending-sha",
+      "d9f339782ba1d17d5ac0ca21543af967ced1b365cb15bfe1994916816336eead"
+    ],
+    "start_ticks": 300753625,
+    "boot_id": "c1ccd67e-4533-42ce-9ad5-04c9e2ed1b3e"
+  },
+  "observed_status": {
+    "status": "WAIT_CHINESE_BATCH",
+    "observed": "2026-11-25T10:59:40+08:00",
+    "predecessor": {
+      "status": "WAIT_CHINESE_BATCH",
+      "controller": 1072885
+    },
+    "resources": null,
+    "active_seconds": 0.005367415025830269
+  },
+  "unique_listener_count": 1,
+  "identity_verified": true,
+  "detached_session_leader": true,
+  "children": [],
+  "campaign_exists": false,
+  "training_gate_published": false,
+  "waiter_file_present": true,
+  "waiter_deleted_receipt": false,
+  "production_sources_verified": 18,
+  "tasks_bound": 9,
+  "vendorlink_reference": {
+    "path": "/home/yongpeng/cross-lingual/reports/documentation/20261119/vendorlink_shared_ffn/dispatch/cpu02/reference.json",
+    "bytes": 1136,
+    "sha256": "954213a120a2a799c76f4736f33b6974c92d158fb1fa58624148e9b7f22d9305"
+  },
+  "gpu_qualification": {
+    "path": "/home/yongpeng/cross-lingual/reports/documentation/20261119/vendorlink_shared_ffn/gpu01/qualification.json",
+    "bytes": 1760,
+    "sha256": "790dba6a7b16fbc332d01cfee9474898454c9ddc352d36db62327520cc93b72e"
+  },
+  "chinese": {
+    "status": "RUNNING",
+    "success": 53,
+    "pending": 0,
+    "active": 1,
+    "failures": 0,
+    "oom_slots": [],
+    "controller_pid": 1072885,
+    "controller_identity_verified": true,
+    "task": "CAB_s6_L2R_text_fixed",
+    "worker_pid": 3439087,
+    "worker_identity_verified": true,
+    "budget": {
+      "training": 1384412,
+      "auxiliary": 190,
+      "generation": 0,
+      "gpu": 47,
+      "analysis": 0
+    }
+  },
+  "gpu": {
+    "total_free_MiB": "32607, 24152",
+    "compute_pid_and_MiB": "3439087, 7684"
+  },
+  "test_costs": {
+    "training": 0,
+    "gpu": 79,
+    "auxiliary": 270
+  },
+  "operations_before_snapshot": [
+    {
+      "name": "operation_1795575582192296285.json",
+      "operation": "verify_actual_waiter_and_gpu_cleanup",
+      "success": false,
+      "actual_seconds": 0.00038312794640660286,
+      "charged_seconds": 1
+    },
+    {
+      "name": "operation_arm_1795575520249358472.json",
+      "operation": "arm_once",
+      "success": true,
+      "charged_seconds": 1,
+      "actual_seconds": 0.13783476036041975
+    },
+    {
+      "name": "operation_prepare_1795575489698980930.json",
+      "operation": "assemble_pending_gate",
+      "success": true,
+      "actual_seconds": 0.013939590193331242,
+      "charged_seconds": 1
+    }
+  ],
+  "cleanup": {
+    "gpu_dir": "/home/yongpeng/cross-lingual/reports/documentation/20261119/vendorlink_shared_ffn/gpu01",
+    "retired_targets": [
+      "gpu01/qualify_gpu.py",
+      "gpu01/gpu_run.py",
+      "gpu01/review/shared_ffn_cuda.zip",
+      "qualify_gpu.py",
+      "gpu_run.py"
+    ],
+    "targets_found": 0,
+    "synthetic_directories": 0,
+    "retained_gpu_evidence": [
+      "admission.json",
+      "console.txt",
+      "qualification.json",
+      "report.zh.md",
+      "result.json",
+      "review",
+      "runtime.json"
+    ],
+    "retained_review_evidence": [
+      "closeout.json",
+      "external_report.zh.md",
+      "primary_disposition.zh.md",
+      "submission.json"
+    ],
+    "previous": {
+      "path": "/home/yongpeng/cross-lingual/reports/documentation/20261119/vendorlink_shared_ffn/gpu01/review/closeout.json",
+      "sha256": "378c5c8bb33083ac9bde740104310dd51045a7944f462b81bd63549fcf1c410d",
+      "bytes": 1482
+    }
+  }
+}
