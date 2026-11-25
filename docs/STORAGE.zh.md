@@ -2,7 +2,7 @@
 
 ## 2026-11-25 英文共享前馈层 GPU 核验
 
-Linux 候选目录的 `gpu01/` 保存准入、整进程计时、原始数值结果、控制台和供分阶段入口读取的 CUDA 资格回执。Windows 已回传这五个小文件，逐件核对 SHA-256。资格回执绑定实际部署中的两个模型入口、整份来源清单和原始证据，英文 GPU 已用 79 秒。核验退出后，Linux 临时目录内的合成阶段端点、文本、教师与逐项分数均已回收。Windows 保管技术报告和本次具名审查材料。[CUDA 资格与绑定](../reports/documentation/20261119/vendorlink_shared_ffn/gpu01/qualification.json) · [执行报告](../reports/documentation/20261119/vendorlink_shared_ffn/gpu01/report.zh.md) · [审查包清单](../reports/documentation/20261119/vendorlink_shared_ffn/gpu01/review/package.json)
+Linux 候选目录的 `gpu01/` 保存准入、整进程计时、原始数值结果、控制台和供分阶段入口读取的 CUDA 资格回执。Windows 已回传这五个小文件，逐件核对 SHA-256。资格回执绑定实际部署中的两个模型入口、整份来源清单和原始证据，英文 GPU 已用 79 秒。核验退出后，Linux 临时目录内的合成阶段端点、文本、教师与逐项分数均已回收。技术报告、网页外审全文及主审处置均已双端保管。已按原字节核对提交 `25c5ce2255ed13e6d992b9168ddf8aff97922660`，可恢复候选目录下的 `qualify_gpu.py`、`gpu_run.py` 及 `gpu01/review/shared_ffn_cuda.zip`。外审闭合后 Windows 退役这三份工作副本（50,496 字节），Linux 退役 `gpu01/` 下同名的两份核验脚本（19,345 字节）。原送审报告中的核验源码链接按这一提交恢复。[Linux 收尾与双端原件身份](../reports/documentation/20261119/vendorlink_shared_ffn/gpu01/review/closeout.json) · [GPU 主审](../reports/documentation/20261119/vendorlink_shared_ffn/gpu01/review/primary_disposition.zh.md) · [CUDA 资格与绑定](../reports/documentation/20261119/vendorlink_shared_ffn/gpu01/qualification.json) · [执行报告](../reports/documentation/20261119/vendorlink_shared_ffn/gpu01/report.zh.md) · [审查包清单](../reports/documentation/20261119/vendorlink_shared_ffn/gpu01/review/package.json)
 
 ## 2026-11-20 双端定向清理与恢复
 

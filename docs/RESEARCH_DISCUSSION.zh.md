@@ -2,7 +2,7 @@
 
 ## 2026-11-25 提前做英文共享前馈层的合成 GPU 核验
 
-用户在核对中文只剩最后一条 worker 后明确要求“现在开始GPU核验吧”。此前 11 月 19、20 日约定的中文整批释放条件，在这一次合成短测上由现场核对资源、保留中文现有承诺后同卡执行替代。英文使用单个 GPU 进程，累计最多 1 GPU 小时，仅用虚构文本和原官方预训练。中文原队列继续执行。用户看完核验结果后单独决定英文正式训练，外审依具体包核准。[原核验范围](../reports/documentation/20261119/vendorlink_shared_ffn/scope.zh.md) · [执行准入](../reports/documentation/20261119/vendorlink_shared_ffn/gpu01/admission.json)
+用户在核对中文只剩最后一条 worker 后明确要求“现在开始GPU核验吧”。此前 11 月 19、20 日约定的中文整批释放条件，在这一次合成短测上由现场核对资源、保留中文现有承诺后同卡执行替代。英文使用单个 GPU 进程，累计最多 1 GPU 小时，仅用虚构文本和原官方预训练。中文原队列继续执行。用户看完核验结果后单独决定英文正式训练，本次另获“允许这个 GPU 包外审”，对应 31,151 字节的具名材料。[该包提交身份](../reports/documentation/20261119/vendorlink_shared_ffn/gpu01/review/submission.json) · [原核验范围](../reports/documentation/20261119/vendorlink_shared_ffn/scope.zh.md) · [执行准入](../reports/documentation/20261119/vendorlink_shared_ffn/gpu01/admission.json)
 
 ## 2026-11-20 接手续行与既有推送范围
 
