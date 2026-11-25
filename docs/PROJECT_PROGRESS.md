@@ -5,7 +5,7 @@
 | 要找的内容 | 入口 |
 |---|---|
 | 当前作业、有效批准、累计预算、数据访问与接手动作 | [当前交接](AI_RESEARCH_HANDOFF.zh.md#当前工作) |
-| 中文六方法现场与英文合成 GPU 启动条件 | [中文队列](AI_RESEARCH_HANDOFF.zh.md#中文-trial3-h-与五基线的共同确认) · [英文候选](AI_RESEARCH_HANDOFF.zh.md#vendorlink账号监督共同评价) |
+| 中文六方法现场与英文共享前馈层 GPU 核验 | [中文队列](AI_RESEARCH_HANDOFF.zh.md#中文-trial3-h-与五基线的共同确认) · [英文候选](AI_RESEARCH_HANDOFF.zh.md#vendorlink账号监督共同评价) |
 | 常设规则与行动边界 | [科研纪律](RESEARCH_DISCIPLINE.zh.md) |
 | 当前合同、批准补充与计算定义 | [设计入口](CURRENT_EXPERIMENT_DESIGN.md) |
 | 下一步与未授权研究 | [科研计划](RESEARCH_PLAN.md) |

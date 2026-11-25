@@ -1,5 +1,9 @@
 # 科研文件存储与恢复
 
+## 2026-11-25 英文共享前馈层 GPU 核验
+
+Linux 候选目录的 `gpu01/` 保存准入、整进程计时、原始数值结果、控制台和供分阶段入口读取的 CUDA 资格回执。Windows 已回传这五个小文件，逐件核对 SHA-256。资格回执绑定实际部署中的两个模型入口、整份来源清单和原始证据，英文 GPU 已用 79 秒。核验退出后，Linux 临时目录内的合成阶段端点、文本、教师与逐项分数均已回收。Windows 保管技术报告和本次具名审查材料。[CUDA 资格与绑定](../reports/documentation/20261119/vendorlink_shared_ffn/gpu01/qualification.json) · [执行报告](../reports/documentation/20261119/vendorlink_shared_ffn/gpu01/report.zh.md) · [审查包清单](../reports/documentation/20261119/vendorlink_shared_ffn/gpu01/review/package.json)
+
 ## 2026-11-20 双端定向清理与恢复
 
 Windows 删除 26 份已结束审查的送审输入 ZIP 和 5 份已结束核验的源码，共 31 文件、69,942,157 逻辑字节。Linux 删除 11 份历史送审 ZIP、3 份核验部署副本及 96 份有对应 .py 源码的缓存，共 110 文件、166,559,720 逻辑字节。两端合计 141 个路径、236,501,877 字节，约 225.55 MiB，逐项核实已不存在。Linux 文件均为单硬链接，删除前分配块合计 166,776,832 字节。[逐项清理回执](../reports/maintenance/20261120/targeted_cleanup.json)

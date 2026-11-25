@@ -1,0 +1,201 @@
+{
+  "status": "PASS",
+  "device": "NVIDIA GeForce RTX 5090",
+  "torch_version": "2.9.1+cu130",
+  "cuda_version": "13.0",
+  "input": "authored stationery only",
+  "accounts": [
+    19,
+    11,
+    11
+  ],
+  "seed": 51,
+  "replay_and_current_streams_and_survivors_equal": true,
+  "arms": {
+    "H_ER": {
+      "updates": 12,
+      "routes": {
+        "current": {
+          "calls": 12,
+          "max_records": 44,
+          "max_channels_at_256": 88,
+          "recomputations_off_thread": 123
+        },
+        "old_label": {
+          "calls": 6,
+          "max_records": 44,
+          "max_channels_at_256": 88,
+          "recomputations_off_thread": 63
+        }
+      },
+      "workload": {
+        "current_ads": 492,
+        "current_updates": 12,
+        "history_ads": 252,
+        "history_groups": 6,
+        "teacher_ads": 316,
+        "teacher_groups": 8
+      },
+      "history_bytes": {
+        "end_1": 174581,
+        "enter_2": 571707,
+        "end_2": 581243,
+        "enter_3": 978891,
+        "end_3": 978891
+      },
+      "restored_groups": 6,
+      "restored_adapter_tensors": 32,
+      "restored_teacher_and_sampler": true,
+      "FFN_updated_each_later_market": true,
+      "Dream_adapter_frozen_in_Agora": true,
+      "identical_Q2_FIT12_scores_on_reload": [
+        "R01",
+        "R11",
+        "R12",
+        "R21",
+        "R22",
+        "R23",
+        "R31",
+        "R32",
+        "R33"
+      ],
+      "isolated_old_gradient": {
+        "market": "Dream",
+        "loss": 0.35038459300994873,
+        "parameters": {
+          "intermediate.dense.weight": {
+            "gradient_norm": 4.857468229602091e-05,
+            "relative_error": 1.3654663462148164e-06
+          },
+          "intermediate.dense.bias": {
+            "gradient_norm": 1.384037659590831e-06,
+            "relative_error": 1.2082048215233954e-06
+          },
+          "output.dense.weight": {
+            "gradient_norm": 2.1054744138382375e-05,
+            "relative_error": 2.043697804765543e-06
+          },
+          "output.dense.bias": {
+            "gradient_norm": 1.8262896901433123e-06,
+            "relative_error": 2.2884210011397954e-06
+          },
+          "head.0.weight": {
+            "gradient_norm": 0.0042308177798986435,
+            "relative_error": 0.0
+          },
+          "head.0.bias": {
+            "gradient_norm": 0.011810759082436562,
+            "relative_error": 0.0
+          },
+          "head.2.weight": {
+            "gradient_norm": 0.003178352490067482,
+            "relative_error": 0.0
+          },
+          "head.2.bias": {
+            "gradient_norm": 0.030165649950504303,
+            "relative_error": 0.0
+          }
+        },
+        "other_encoder_and_current_adapter_gradients_absent": true,
+        "restored_dropout_and_CPU_CUDA_RNG": null
+      }
+    },
+    "H_full": {
+      "updates": 12,
+      "routes": {
+        "current": {
+          "calls": 12,
+          "max_records": 44,
+          "max_channels_at_256": 88,
+          "recomputations_off_thread": 123
+        },
+        "old_label": {
+          "calls": 6,
+          "max_records": 44,
+          "max_channels_at_256": 88,
+          "recomputations_off_thread": 63
+        },
+        "birth": {
+          "calls": 6,
+          "max_records": 44,
+          "max_channels_at_256": 88,
+          "recomputations_off_thread": 63
+        }
+      },
+      "workload": {
+        "current_ads": 492,
+        "current_updates": 12,
+        "history_ads": 252,
+        "history_groups": 6,
+        "teacher_ads": 316,
+        "teacher_groups": 8,
+        "deterministic_history_groups": 6
+      },
+      "history_bytes": {
+        "end_1": 174581,
+        "enter_2": 571707,
+        "end_2": 581243,
+        "enter_3": 978891,
+        "end_3": 978891
+      },
+      "restored_groups": 6,
+      "restored_adapter_tensors": 32,
+      "restored_teacher_and_sampler": true,
+      "FFN_updated_each_later_market": true,
+      "Dream_adapter_frozen_in_Agora": true,
+      "identical_Q2_FIT12_scores_on_reload": [
+        "R01",
+        "R11",
+        "R12",
+        "R21",
+        "R22",
+        "R23",
+        "R31",
+        "R32",
+        "R33"
+      ],
+      "isolated_old_gradient": {
+        "market": "Dream",
+        "loss": 2.534637133067008e-06,
+        "parameters": {
+          "intermediate.dense.weight": {
+            "gradient_norm": 6.855931360405521e-07,
+            "relative_error": 1.1858245443363558e-06
+          },
+          "intermediate.dense.bias": {
+            "gradient_norm": 1.961300455377568e-08,
+            "relative_error": 9.306226615990454e-07
+          },
+          "output.dense.weight": {
+            "gradient_norm": 4.3939562033301627e-07,
+            "relative_error": 1.040989900502609e-06
+          },
+          "output.dense.bias": {
+            "gradient_norm": 4.443312562329993e-08,
+            "relative_error": 8.925466659093217e-07
+          },
+          "head.0.weight": {
+            "gradient_norm": 0.00018938251014333218,
+            "relative_error": 0.0
+          },
+          "head.0.bias": {
+            "gradient_norm": 0.0005673103732988238,
+            "relative_error": 0.0
+          },
+          "head.2.weight": {
+            "gradient_norm": 0.0001320921437582001,
+            "relative_error": 0.0
+          },
+          "head.2.bias": {
+            "gradient_norm": 0.0013942164368927479,
+            "relative_error": 0.0
+          }
+        },
+        "other_encoder_and_current_adapter_gradients_absent": true,
+        "restored_dropout_and_CPU_CUDA_RNG": true
+      }
+    }
+  },
+  "cuda_max_allocated": 2793304576,
+  "cuda_max_reserved": 3112173568
+}
