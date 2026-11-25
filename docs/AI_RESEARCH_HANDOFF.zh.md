@@ -6,17 +6,13 @@
 
 ### 中文 trial3 H 与五基线的共同确认
 
-11 月 24 日 **10:06:11**，Linux 派发账为 `RUNNING`。54 条轨迹中，45 条首试成功且已释放，3 条运行，6 条待派，0 失败，无预算停派，OOM 恢复槽为空。ABC、BCA 各完成 18/18，CAB 完成 9/18，待派的六条均为 CAB／seed 6。原控制器 PID 1072885 和三个 worker 的身份相符，正式门绑定的 54 份生产来源、授权和分析约定均通过大小及 SHA256 核对。10:06:49 复核三个 PID 仍在，训练完成及后处理回执尚未出现。[最新派发、进程与费用现场](../reports/documentation/20261118/h_history_benchmark/start/progress_20261124_100611.json) · [原启动身份](../reports/documentation/20261118/h_history_benchmark/start/armed.json) · [正式门](../reports/documentation/20261118/h_history_benchmark/start/formal_gate.json)
+11 月 25 日 **10:01:10**，Linux 派发账为 `RUNNING`。54 条轨迹中，53 条首试成功且已释放，1 条运行，0 条待派，0 失败，无预算停派，OOM 恢复槽为空。ABC、BCA 各完成 18/18，CAB 完成 17/18。原控制器 PID 1072885 和最后一个 worker 的身份相符，正式门绑定的 54 份生产来源、授权和分析约定均通过大小及 SHA256 核对。10:01:47 复核该 PID 仍在，训练完成及后处理回执尚未出现。[最新派发、进程与费用现场](../reports/documentation/20261118/h_history_benchmark/start/progress_20261125_100110.json) · [原启动身份](../reports/documentation/20261118/h_history_benchmark/start/armed.json) · [正式门](../reports/documentation/20261118/h_history_benchmark/start/formal_gate.json)
 
-| 运行中的轨迹 | PID | 最近一次原生更新记录 |
-|---|---:|---|
-| CAB／L²R，seed 4 | 2482924 | 第 3 域，累计 648/864 |
-| CAB／L²R，seed 5 | 3245464 | 第 1 域，累计 264/864 |
-| CAB／FOREVER，seed 5 | 3303930 | 第 3 域，累计 624/864 |
+最后一条 CAB／seed 6／L²R 于 11 月 24 日 17:49:14 开始，PID 3439087。最近一次原生更新记录在 11 月 25 日 09:57:30，第 2 域完成 216/288，累计 504/864。
 
-训练已结算 304 小时 35 分 58 秒，另结算辅助 190 秒、既有 GPU 核验 47 秒。三个在跑 worker 的生命周期合计约 33 小时 20 分，退出后结算。总预算 720 任务小时，其中训练 700。RTX 5090 的计算进程表仅有这三个 worker，整卡空闲 11,193 MiB，利用率 89%。文件系统可用约 369.4 GiB，队列目录约 173.9 GiB，低于 320 GiB 上限。[现场账与资源](../reports/documentation/20261118/h_history_benchmark/start/progress_20261124_100611.json)
+训练已结算 384 小时 33 分 32 秒，另结算辅助 190 秒、既有 GPU 核验 47 秒。最后一个 worker 已运行约 16 小时 12 分，退出后结算。总预算 720 任务小时，其中训练 700。RTX 5090 的计算进程表只有该 worker，整卡空闲 24,152 MiB。文件系统可用约 342.5 GiB，队列目录约 194.5 GiB，低于 320 GiB 上限。[现场账与资源](../reports/documentation/20261118/h_history_benchmark/start/progress_20261125_100110.json)
 
-本批已完成的六条 L²R 用时为 30.10–31.20 小时，覆盖 ABC 与 BCA。按本批各方法平均耗时和实际领取顺序，三槽可用且无重试或额外等待时，训练中心估计还需约 37.6 小时，即 11 月 25 日 23:42 完成。以本批 L²R 最快和历史最慢为两个排程情形，训练约在 11 月 25 日 23:07 至 26 日 08:45 完成。待派的 CAB／seed 6／L²R 是三种估计中最后完成的训练。原队列随后接续生成、盲评与分析。串行评分参考 5.11 小时，生成、分析及释放另计。[本次排期依据](../reports/documentation/20261118/h_history_benchmark/start/progress_20261124_100611.json) · [上次观测](../reports/documentation/20261118/h_history_benchmark/start/progress_20261123_101220.json) · [范围与开放条件](../reports/documentation/20261118/h_history_benchmark/scope.zh.md) · [接续授权](../reports/documentation/20261118/h_history_benchmark/start/authorization.zh.md)
+同为 CAB 的 L²R seed 4、5 分别实测 31.86、30.28 小时。按这两个同顺序耗时估计，最后一条约在 11 月 26 日 00:06 至 01:41 完成，中心估计 00:53，剩约 14.1–15.7 小时。按上一批 L²R 最慢耗时估计，训练约在 26 日 06:34 完成。原队列随后接续生成、盲评与分析。串行评分参考 5.11 小时，生成、分析及释放另计。[实测与排期](../reports/documentation/20261118/h_history_benchmark/start/progress_20261125_100110.json) · [上次观测](../reports/documentation/20261118/h_history_benchmark/start/progress_20261124_100611.json) · [范围与开放条件](../reports/documentation/20261118/h_history_benchmark/scope.zh.md) · [接续授权](../reports/documentation/20261118/h_history_benchmark/start/authorization.zh.md)
 
 11 月 19 日 VendorLink 整批完成并结算释放后，中文原监听于 17:09:01 核准资源。17:09:17，ABC／seed 4 的 trial3 H 产生第一笔原生优化更新，同一进程留证、删除 Linux 一次性副本并继续派工。生产版本为 `e1219ac0`。[前序释放](../reports/documentation/20261118/h_history_benchmark/start/ready.json) · [首笔更新](../reports/documentation/20261118/h_history_benchmark/start/first_update.json) · [自删回执](../reports/documentation/20261118/h_history_benchmark/start/waiter_deleted.json) · [首日晚间观测](../reports/documentation/20261118/h_history_benchmark/start/progress_20261119_202205.json)
 
