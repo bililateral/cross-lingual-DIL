@@ -4,9 +4,9 @@
 
 ## 中文 trial3 H 与五基线的共同确认
 
-沿原控制器接续 54 条轨迹。首次局部 CUDA OOM 按轨迹身份保留首败与费用，原槽在进程退出、显存释放且预算允许后最多重试一次，健康槽继续领取其他轨迹。训练收尾先核对 54 个不同身份的成功回执、162 个端点及训练结算。随后原队列生成一次共同的新 120 群，完成 324 格的 raw、stage-cal、first-cal 盲评分。核齐全部身份、群序、校准和摘要后一次读取 pairs，owners 持续封存。原账按 720 累计任务小时结算，其中训练 700 小时。[合同与故障处置](../reports/documentation/20261118/h_history_benchmark/scope.zh.md) · [正式门](../reports/documentation/20261118/h_history_benchmark/start/formal_gate.json)
+沿原控制器接续 54 条轨迹。若出现首次局部 CUDA OOM，保留首败和费用，健康槽继续派发。需对该身份及尝试登记具名恢复请求；原控制器核实旧 PID 退出、显存释放、资源和剩余预算足够后，原槽才从固定初态重试一次。训练收尾核对 54 个不同身份的成功回执、162 个端点及训练账。随后原队列生成一次共同的新 120 群，324 格的 raw、stage-cal、first-cal 盲评分齐全并核验后一次读取 pairs，owners 持续封存。原账按 720 累计小时结算，其中训练 700 小时。[六方法合同与故障处置](../reports/documentation/20261118/h_history_benchmark/scope.zh.md) · [正式门](../reports/documentation/20261118/h_history_benchmark/start/formal_gate.json)
 
-按 raw MAP 对每个基线列出 H 减基线的九个同顺序、同 seed 差值和均值。并列报告两旧域最终 O、遗忘 F、两旧域取得 A_acq、第二和第三域取得 N、第三域最终 Z 及三域最终均值，保留全部正、零、负差。整批结束后核实末笔结算与进程释放。[预定分析口径](../reports/documentation/20261118/h_history_benchmark/scope.zh.md#一批新群与一次开放) · [现场与排期](AI_RESEARCH_HANDOFF.zh.md#中文-trial3-h-与五基线的共同确认)
+按 raw MAP 对每个基线列出 H 减基线的九个同顺序、同 seed 差值及均值，以百分点报告。ΔF 为负表示遗忘较少，ΔO 为正表示旧域最终更好。同时报告 A_acq、N、Z 和三域最终均值，保留正、零、负结果。用户已决定按实测差值出表，未设最低提升或显著性入表门槛。整批结束后核实末笔结算与进程释放。[正式分析口径](../reports/documentation/20261118/h_history_benchmark/scope.zh.md#一批新群与一次开放) · [现场与排期](AI_RESEARCH_HANDOFF.zh.md#中文-trial3-h-与五基线的共同确认)
 
 ## VendorLink账号监督：FIT12共同协议后续
 
