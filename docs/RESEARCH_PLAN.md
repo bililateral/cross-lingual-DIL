@@ -12,7 +12,7 @@
 
 四组训练、开发评价、结果外审及主审已结案。撰写结果时分别引用同结构 ER、SEQ、外部两读取器和预指定的原无适配器 ER。Dream 同时报告取得、遗忘与末态。该批没有待接续训练或确认。[实测分析](../reports/documentation/20261118/vendorlink_market_training/result/report.zh.md) · [结果主审](../reports/documentation/20261118/vendorlink_market_training/result/review/primary_disposition.zh.md)
 
-英文共享前馈候选的单进程 CUDA 核验、增量外审和主审处置已完成。下一步由用户决定是否开始真实市场的 H_SEQ 三个 seed。若获批准，由独立正式门绑定九条身份、候选 CUDA 资格和已用费用。H_SEQ、H_ER、H_full 各组三条训练及盲评分齐全才分析，按各组冻结判据接续。外部 V_SET、V_CLS 沿用上批已开放聚合。[GPU 核验及主审](../reports/documentation/20261119/vendorlink_shared_ffn/gpu01/review/primary_disposition.zh.md) · [候选判据](../reports/documentation/20261119/vendorlink_shared_ffn/scope.zh.md) · [分阶段合同](../reports/documentation/20261119/vendorlink_shared_ffn/dispatch/scope.zh.md)
+英文共享前馈候选已获条件开训授权。下一步由 Linux 上的原监听等待中文整批结算与释放，按首两槽显存、主存、CPU、磁盘准入开放 H_SEQ 的 seed 51/52/53。看到首笔优化更新后核对自删回执。H_SEQ、H_ER、H_full 各组三条训练及盲评分齐全才分析，按原组门决定后续投入。V_SET、V_CLS 使用上批已开放聚合，confirm 封存。[条件开训授权](../reports/documentation/20261119/vendorlink_shared_ffn/start/authorization.zh.md) · [Linux 监听实况](../reports/documentation/20261119/vendorlink_shared_ffn/start/armed_observation.json) · [候选判据](../reports/documentation/20261119/vendorlink_shared_ffn/scope.zh.md) · [分阶段合同](../reports/documentation/20261119/vendorlink_shared_ffn/dispatch/scope.zh.md)
 
 已结案的四组合同要求 Full 相对同结构 ER 的少忘与旧域末态增益各至少 2 个百分点，并同时通过两旧域末态及新域取得、净学习和稳定性保护。遗忘压力、Full 对 H_SEQ 的保持和外部 VendorLink 两读取器分别判断。按训练 111 h、核验与评分 5 h、辅助 4 h 分桶。confirm 保持封存。[冻结比较、顺序和开训排程](../reports/documentation/20261118/vendorlink_market_training/proposal.zh.md)
 

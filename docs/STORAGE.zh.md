@@ -1,5 +1,13 @@
 # 科研文件存储与恢复
 
+## 2026-11-25 英文条件开训与两端收尾
+
+Linux 英文独立部署为 `reports/documentation/20261119/vendorlink_shared_ffn/formal`。Windows 已回传待发布门、监听身份、现场观测、核验与主执行者处置。11:07:18 再核，12 份具名源码、范围与回执的 SHA-256 双端逐份一致，原监听仍在等待中文整批。活动监听 `workspace/scripts/once_wait.py` 在运行首笔更新后自行删除，Linux 留 `campaign/waiter_deleted.json`。18 份生产来源由待发布门绑定。中文原队列、官方预训练及两批正式证据均按原位置保管。[已部署的门内容](../reports/documentation/20261119/vendorlink_shared_ffn/start/gate.pending.json) · [现场身份](../reports/documentation/20261119/vendorlink_shared_ffn/start/armed_observation.json)
+
+11 月 25 日双端复查刚完成的 GPU 核验，临时脚本两份、临时合成端点与逐项输出、31,151 字节的 GPU 送审 ZIP 均无残留。此次复查新增删除该轮 GPU 文件 0 份。资格回执、计时和原始数量证据、外审原文及处置保持原件。原脚本和送审包从提交 `25c5ce22` 按下节路径恢复。[上轮回执](../reports/documentation/20261119/vendorlink_shared_ffn/gpu01/review/closeout.json) · [本轮 Linux 复核](../reports/documentation/20261119/vendorlink_shared_ffn/start/cleanup.json)
+
+本次新增监听的单核合成核验和免审处置完成后，Windows 清理 `start/qualify_wait.py`（7,919 字节）与 `start/review/wait_review.zip`（21,467 字节），Linux 清理 `formal/setup/qualify_wait.py`（7,919 字节）；新 ZIP 未上传。两份原字节均已与本地提交 `2b0a9c1de57e420f08e0b4fbb4f4586e2c9cbf31` 的对应 Windows 路径核对，三条工作路径共 37,305 字节。保留合成通过回执、包清单、用户免审决定及唯一的活动监听。一次只读核对因错误假定调度表类型退出，原失败计 1 辅助秒，随后核实成功。失败及成功费用均由英文原账接入。本次定向收尾沿用 12 月 5 日的大清理到期日。[合成核验](../reports/documentation/20261119/vendorlink_shared_ffn/start/wait_cpu1.json) · [清单](../reports/documentation/20261119/vendorlink_shared_ffn/start/review/package.json) · [免审决定](../reports/documentation/20261119/vendorlink_shared_ffn/start/review/release.json) · [Linux 清理回执](../reports/documentation/20261119/vendorlink_shared_ffn/start/cleanup.json)
+
 ## 2026-11-25 英文共享前馈层 GPU 核验
 
 Linux 候选目录的 `gpu01/` 保存准入、整进程计时、原始数值结果、控制台和供分阶段入口读取的 CUDA 资格回执。Windows 已回传这五个小文件，逐件核对 SHA-256。资格回执绑定实际部署中的两个模型入口、整份来源清单和原始证据，英文 GPU 已用 79 秒。核验退出后，Linux 临时目录内的合成阶段端点、文本、教师与逐项分数均已回收。技术报告、网页外审全文及主审处置均已双端保管。已按原字节核对提交 `25c5ce2255ed13e6d992b9168ddf8aff97922660`，可恢复候选目录下的 `qualify_gpu.py`、`gpu_run.py` 及 `gpu01/review/shared_ffn_cuda.zip`。外审闭合后 Windows 退役这三份工作副本（50,496 字节），Linux 退役 `gpu01/` 下同名的两份核验脚本（19,345 字节）。原送审报告中的核验源码链接按这一提交恢复。[Linux 收尾与双端原件身份](../reports/documentation/20261119/vendorlink_shared_ffn/gpu01/review/closeout.json) · [GPU 主审](../reports/documentation/20261119/vendorlink_shared_ffn/gpu01/review/primary_disposition.zh.md) · [CUDA 资格与绑定](../reports/documentation/20261119/vendorlink_shared_ffn/gpu01/qualification.json) · [执行报告](../reports/documentation/20261119/vendorlink_shared_ffn/gpu01/report.zh.md) · [审查包清单](../reports/documentation/20261119/vendorlink_shared_ffn/gpu01/review/package.json)

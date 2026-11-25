@@ -2,15 +2,15 @@
 
 ## 当前工作
 
-以下时点均为北京时间。中文六方法由原控制器接续。英文共享前馈候选已按 11 月 25 日补充授权提前完成单进程合成 GPU 核验。[现行合同](CURRENT_EXPERIMENT_DESIGN.md#当前合同入口) · [下一步与条件](RESEARCH_PLAN.md)
+以下时点均为北京时间。中文六方法在跑最后一条训练。英文 FIT12 共享前馈层实验已获条件开训授权，独立监听已挂起，等待中文整批结算释放。[现行合同](CURRENT_EXPERIMENT_DESIGN.md#当前合同入口) · [下一步与条件](RESEARCH_PLAN.md)
 
 ### 中文 trial3 H 与五基线的共同确认
 
-11 月 25 日 10:01:10，Linux 派发账为 `RUNNING`。54 条轨迹中，53 条首试成功且已释放，1 条运行，0 条待派，0 失败，无预算停派，OOM 恢复槽为空。ABC、BCA 各完成 18/18，CAB 完成 17/18。原控制器 PID 1072885 和最后一个 worker 的身份相符，正式门绑定的 54 份生产来源、授权和分析约定均通过大小及 SHA256 核对。**10:14:51** 英文短测退出时再核，原中文 worker 身份一致，53 条成功、零失败，整卡只余该 worker。[派发、进程与费用现场](../reports/documentation/20261118/h_history_benchmark/start/progress_20261125_100110.json) · [同卡短测退出观测](../reports/documentation/20261119/vendorlink_shared_ffn/gpu01/runtime.json) · [正式门](../reports/documentation/20261118/h_history_benchmark/start/formal_gate.json)
+11 月 25 日 11:00:16，中文原控制器 PID 1072885 与最后一个 worker PID 3439087 的属主、命令、工作目录和内核身份均吻合。53/54 条训练成功，1 条运行，0 条待派、0 失败、0 个 OOM 恢复槽。前次逐条回执核对为 ABC、BCA 各 18/18，CAB 17/18，54 份生产来源及授权、分析约定均匹配。[最新双队列观测](../reports/documentation/20261119/vendorlink_shared_ffn/start/armed_observation.json) · [逐条训练与来源核对](../reports/documentation/20261118/h_history_benchmark/start/progress_20261125_100110.json) · [中文正式门](../reports/documentation/20261118/h_history_benchmark/start/formal_gate.json)
 
-最后一条 CAB／seed 6／L²R 于 11 月 24 日 17:49:14 开始，PID 3439087。最近一次原生更新记录在 11 月 25 日 09:57:30，第 2 域完成 216/288，累计 504/864。
+最后一条 CAB／seed 6／L²R 于 11 月 24 日 17:49:14 开始。11 月 25 日 10:01 的进度快照保存了 09:57:30 的原生记录，第 2 域完成 216/288，累计 504/864。11:00 的观测只查作业、资源和结费。
 
-训练已结算 384 小时 33 分 32 秒，另结算辅助 190 秒、既有 GPU 核验 47 秒。最后一个 worker 已运行约 16 小时 12 分，退出后结算。总预算 720 任务小时，其中训练 700。RTX 5090 的计算进程表只有该 worker，整卡空闲 24,152 MiB。文件系统可用约 342.5 GiB，队列目录约 194.5 GiB，低于 320 GiB 上限。[现场账与资源](../reports/documentation/20261118/h_history_benchmark/start/progress_20261125_100110.json)
+11:00:16 中文账已结算训练 384 小时 33 分 32 秒、辅助 190 秒、既有 GPU 核验 47 秒。运行中的最后一条退出后结算。总预算 720 任务小时，其中训练 700。卡上只有该中文 worker，显存空闲 24,152 MiB。10:01 的存储观测为文件系统可用约 342.5 GiB，队列目录约 194.5 GiB，目录上限 320 GiB。[最新运行账](../reports/documentation/20261119/vendorlink_shared_ffn/start/armed_observation.json) · [前次存储观测](../reports/documentation/20261118/h_history_benchmark/start/progress_20261125_100110.json)
 
 同为 CAB 的 L²R seed 4、5 分别实测 31.86、30.28 小时。按这两个同顺序耗时估计，最后一条约在 11 月 26 日 00:06 至 01:41 完成，中心估计 00:53，剩约 14.1–15.7 小时。按上一批 L²R 最慢耗时估计，训练约在 26 日 06:34 完成。原队列随后接续生成、盲评与分析。串行评分参考 5.11 小时，生成、分析及释放另计。[实测与排期](../reports/documentation/20261118/h_history_benchmark/start/progress_20261125_100110.json) · [上次观测](../reports/documentation/20261118/h_history_benchmark/start/progress_20261124_100611.json) · [范围与开放条件](../reports/documentation/20261118/h_history_benchmark/scope.zh.md) · [接续授权](../reports/documentation/20261118/h_history_benchmark/start/authorization.zh.md)
 
@@ -18,7 +18,7 @@
 
 ### VendorLink账号监督共同评价
 
-- **英文共享前馈候选的 GPU 合成核验已通过。** 11 月 25 日 10:14:51，ER、Full 各完成 12 次真实优化更新；两条旧监督在 CUDA 重算时均走原市场，四个共享前馈张量和关系头均有非零梯度。两方法各九格的 Q2、FIT12 及分数重载一致。最大合成封装各 978,891 字节，整 PID 显存采样峰值 3.5352 GiB，英文 GPU 计 79 秒。CPU 原实现审查和 15 个分阶段合成情形已有证据。GPU 增量外审原文已回收，主审已逐项闭合。正式训练待用户决定，首组为 H_SEQ 的 seed 51/52/53。[GPU 实测](../reports/documentation/20261119/vendorlink_shared_ffn/gpu01/report.zh.md) · [GPU 主审及结论边界](../reports/documentation/20261119/vendorlink_shared_ffn/gpu01/review/primary_disposition.zh.md) · [原实现主审](../reports/documentation/20261119/vendorlink_shared_ffn/review/primary_disposition.zh.md) · [分阶段实测](../reports/documentation/20261119/vendorlink_shared_ffn/dispatch/report.zh.md)
+- **英文共享前馈层的正式监听已挂起。** 11 月 25 日 10:58:40 启动，11:00:16 核实唯一 PID 3632222，状态 `WAIT_CHINESE_BATCH`，无子进程，正式门和英文队列尚未创建。Linux 入口为 `reports/documentation/20261119/vendorlink_shared_ffn/formal`。中文全部训练、生成、确认、分析完成并结算释放后，按首两槽资源准入自动派 H_SEQ 的 seed 51/52/53。首笔真实优化更新触发 Linux 监听自删，凭 `campaign/waiter_deleted.json` 核对；查看后续进度直接读取这个目录。H_ER、H_full 仍由各组冻结条件决定。既有 CUDA 核验中 ER、Full 各 12 次更新、各九格重载一致，最大合成封装 978,891 字节，采样峰值 3.5352 GiB，GPU 计 79 秒。CUDA 外审与主审已结案；本次监听按用户决定免网页外审，单核合成核验通过。[条件开训授权](../reports/documentation/20261119/vendorlink_shared_ffn/start/authorization.zh.md) · [Linux 监听实况](../reports/documentation/20261119/vendorlink_shared_ffn/start/armed_observation.json) · [GPU 主审](../reports/documentation/20261119/vendorlink_shared_ffn/gpu01/review/primary_disposition.zh.md) · [监听核验](../reports/documentation/20261119/vendorlink_shared_ffn/start/review/primary_disposition.zh.md) · [分阶段实测](../reports/documentation/20261119/vendorlink_shared_ffn/dispatch/report.zh.md)
 - **VendorLink FIT12 市场适配器四组已完成。** 17:08:26 整批开放 dev，12/12 条首试成功，confirm 继续封存。对同结构 ER，Full 平均少忘 0.8861 pp、旧域最终高 0.3376 pp，均低于预定 2 pp。AlphaBay 最终低 0.1528 pp、Dream 最终高 0.8280 pp。Dream 净学 0.3326 pp，Agora 净学 5.0317 pp。对外部 V_SET 的旧域优势成立，完整外部门因 Dream 取得保护未过，正式裁决 `full_application=false`。结果外审全文已回收，主执行者逐项闭合。本批按开发结果结案。正式端点、共享编码器及非空适配器已清理，保留聚合指标、预测矩阵及六群记忆。[权重保管回执](../reports/maintenance/20261119/vendorlink_market_weights/receipt.json) · [实测分析](../reports/documentation/20261118/vendorlink_market_training/result/report.zh.md) · [原生裁决](../reports/documentation/20261118/vendorlink_market_training/result/decision.json) · [来源及运行核对](../reports/documentation/20261118/vendorlink_market_training/result/check.json) · [结果主审](../reports/documentation/20261118/vendorlink_market_training/result/review/primary_disposition.zh.md)
 - **上一批单一 β 探针已结案。** 降低 β 后 Dream 初学改善，AlphaBay 最终退步，旧域分别不退步的联合条件仍为 false。11 月 17 日 10:19 的回执确认训练、盲评分和分析完整、控制器退出，dev 已整批开放，confirm 仍封存。追加训练或开放 confirm 需要新的具体决定。[合同](../reports/documentation/20261113/vendorlink_beta_quarter/scope.zh.md) · [完成观测](../reports/documentation/20261113/vendorlink_beta_quarter/result/observation.json) · [结果与适用范围](../reports/documentation/20261113/vendorlink_beta_quarter/result/report.zh.md)
 - 追溯运行时，11 月 17 日 00:11 的作业已用[迁移身份及门绑定](../reports/documentation/20261116/h_ablation_result/recovery/state/beta_handover.json)，根启动文件当时已属历史。该时点的进程和 worker 核对见[原始现场观测](../reports/documentation/20261117/handoff_sync/beta_observation.json)。
@@ -35,9 +35,9 @@ Evolution 以 [STOP_LEARNING](../reports/documentation/20261108/evolution_regist
 
 ### 文件保管与本轮交付
 
-11 月 20 日双端定向清理已完成，删除 141 个路径。中文活跃批次、英文待做 CUDA 核验和原始证据继续保管。大清理周期为 11 月 20 日至 12 月 5 日。[当轮清理回执](../reports/maintenance/20261120/targeted_cleanup.json) · [恢复入口](STORAGE.zh.md#2026-11-20-双端定向清理与恢复)
+11 月 25 日再次核对，刚完成的 GPU 核验临时脚本、模型及送审 ZIP 均已清理，资格回执和审查原件继续保管。中文活动资产、英文正式部署和待自删监听继续保管。11 月 20 日的大清理周期至 12 月 5 日。[当前双端保管](STORAGE.zh.md#2026-11-25-英文条件开训与两端收尾) · [上次清理回执](../reports/maintenance/20261120/targeted_cleanup.json)
 
-11 月 20 日最近一批获准推送的 24 条提交已交付至 `eff5cbc2`。接手时 Windows HEAD 与实际远端同名分支一致，工作区干净。本次接手记录按后续本地提交保管。11 月 17 日已删训练权重的复核依据为保存的实测结果、日志和原回执。指标汇总中的中文 H 公式展示与实测报告各有出处。[本批 Git 交付](STORAGE.zh.md#2026-11-20-双端定向清理与恢复) · [权重保管](STORAGE.zh.md#2026-11-17-linux剩余训练权重清理后的当前保管) · [展示来源](STORAGE.zh.md#2026-11-17-当前展示文件与同步索引)
+11 月 20 日最近一批获准推送的 24 条提交已交付至 `eff5cbc2`。11 月 25 日本次监听与收尾按本地提交保管。11 月 17 日已删训练权重的复核依据为保存的实测结果、日志和原回执。汇总中的中文 H 公式展示与实测报告各有出处。[已完成的 Git 交付](STORAGE.zh.md#2026-11-20-双端定向清理与恢复) · [权重保管](STORAGE.zh.md#2026-11-17-linux剩余训练权重清理后的当前保管) · [展示来源](STORAGE.zh.md#2026-11-17-当前展示文件与同步索引)
 
 ## 近期执行与审查历史
 
@@ -541,7 +541,7 @@ Git交付（2026-10-22）：用户明确要求将本地7个未推送提交交付
 
 当前状态只看顶部按研究线组织的小节；本节是证据导航。按本轮实际变化确定最小核验，未变且适用的证据可复用，不因换Agent递归重读或重跑全部历史。
 
-接手四组开发训练从顶部唯一活动项的[正式门](../reports/documentation/20261118/vendorlink_market_training/execution/formal_gate.json)、[最近现场观测](../reports/documentation/20261118/vendorlink_market_training/execution/status_observation.json)和[运行计划](RESEARCH_PLAN.md#vendorlink账号监督fit12共同协议后续)进入，按实际进程及最新回执续接同一队列。前序依据按需读取单一 β 完整结果及六项主审、中文八配置消融结果及 18 项主审。中文原暂停已由完整执行及结案取代。Evolution 和旧 ABC 均按原停止结论关闭。历史模型以 11 月 17 日删除回执为准，本批新增端点按存储顶部保管。
+接手中文六方法与英文共享前馈层，从顶部对应项进入各自的 Linux 正式目录。英文先看 `wait/status.json`，放行后看 `campaign/controller.json`、`campaign/waiter_deleted.json`、阶段回执及预算。已结束的英文四组作为冻结对照。单一 β、中文八配置消融、Evolution、旧 ABC 及已删权重按对应原件和最新存储记录追溯。[英文监听部署](../reports/documentation/20261119/vendorlink_shared_ffn/start/armed_observation.json) · [四组完成结果](../reports/documentation/20261118/vendorlink_market_training/result/report.zh.md) · [现行保管](STORAGE.zh.md)
 
 接手首先核对本地分支/工作区、当前文档与来源回执。涉及活动作业或资源时，按第7节只读核对精确Linux目录，不凭旧PID/摘要判断状态；纯文档接手更新不冒充新的服务器观测。旧的Windows资格例外已经完成，后续科研执行默认Linux既有py310。身份语义、各轮已固定分域与数据用途转换、PGP计数勘误、原始结果优先及避免重复核验的具体边界均见计划和对应合同；不要把已改写展示表中的H或消融行当实测证据。
 

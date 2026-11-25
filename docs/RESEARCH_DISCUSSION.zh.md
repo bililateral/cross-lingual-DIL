@@ -1,5 +1,9 @@
 # 训练期间的科研流程与需求讨论
 
+## 2026-11-25 英文正式训练条件启动及监听免审
+
+用户要求“前面这个实验结束后且GPU显存满足时自动启动该实验，脚本启动实验后自删”，并要求清理刚完成的 GPU 核验临时物、更新项目记录。此次决定接续已通过的共享前馈候选，替代此前“看完 GPU 核验再决定正式训练”的等待状态。前序是中文六方法整批生成、评分、分析、结算和释放。Linux 服务仅在首组资源准入后开 H_SEQ，真实更新触发自删。用户另明确“本次监听免网页外审”，对应 21,467 字节的监听增量包，提交次数为零。[条件开训授权](../reports/documentation/20261119/vendorlink_shared_ffn/start/authorization.zh.md) · [Linux 监听实况](../reports/documentation/20261119/vendorlink_shared_ffn/start/armed_observation.json) · [免审决定与本地处置](../reports/documentation/20261119/vendorlink_shared_ffn/start/review/release.json)
+
 ## 2026-11-25 提前做英文共享前馈层的合成 GPU 核验
 
 用户在核对中文只剩最后一条 worker 后明确要求“现在开始GPU核验吧”。此前 11 月 19、20 日约定的中文整批释放条件，在这一次合成短测上由现场核对资源、保留中文现有承诺后同卡执行替代。英文使用单个 GPU 进程，累计最多 1 GPU 小时，仅用虚构文本和原官方预训练。中文原队列继续执行。用户看完核验结果后单独决定英文正式训练，本次另获“允许这个 GPU 包外审”，对应 31,151 字节的具名材料。[该包提交身份](../reports/documentation/20261119/vendorlink_shared_ffn/gpu01/review/submission.json) · [原核验范围](../reports/documentation/20261119/vendorlink_shared_ffn/scope.zh.md) · [执行准入](../reports/documentation/20261119/vendorlink_shared_ffn/gpu01/admission.json)
