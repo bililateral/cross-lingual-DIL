@@ -1,5 +1,9 @@
 # 训练期间的科研流程与需求讨论
 
+## 2026-11-26 中文六方法结果回传与一次外审
+
+用户要求同步并仔细分析已完成的中文六方法结果，并核对英文共享前馈进展。中文原生汇总与回执按具名清单回传。用户明确答复“允许这份结果包外审”，对应 28,976 字节的七文件 ZIP。该包按许可通过本地 Playwright MCP 一次提交网页 GPT-6 Pro，完整回收并独立处置。[回传核验](../reports/documentation/20261118/h_history_benchmark/result/sync.json) · [具体包与授权](../reports/documentation/20261118/h_history_benchmark/result/review/submission.json) · [外审后主审](../reports/documentation/20261118/h_history_benchmark/result/review/primary_disposition.zh.md)
+
 ## 2026-11-25 英文正式训练条件启动及监听免审
 
 用户要求“前面这个实验结束后且GPU显存满足时自动启动该实验，脚本启动实验后自删”，并要求清理刚完成的 GPU 核验临时物、更新项目记录。此次决定接续已通过的共享前馈候选，替代此前“看完 GPU 核验再决定正式训练”的等待状态。前序是中文六方法整批生成、评分、分析、结算和释放。Linux 服务仅在首组资源准入后开 H_SEQ，真实更新触发自删。用户另明确“本次监听免网页外审”，对应 21,467 字节的监听增量包，提交次数为零。[条件开训授权](../reports/documentation/20261119/vendorlink_shared_ffn/start/authorization.zh.md) · [Linux 监听实况](../reports/documentation/20261119/vendorlink_shared_ffn/start/armed_observation.json) · [免审决定与本地处置](../reports/documentation/20261119/vendorlink_shared_ffn/start/review/release.json)

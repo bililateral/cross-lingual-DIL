@@ -1,5 +1,11 @@
 # 科研文件存储与恢复
 
+## 2026-11-26 中文六方法正式结果回传
+
+Windows 具名 SFTP 取回 7 份正式汇总、训练与后处理回执及预算，合计 110,294 字节，逐份核对大小和 SHA-256。Linux 保管 162 个端点、评分角色、组级指标、正文和标签载荷。owners 沿原封存约定保存。Windows 对应运行相对路径保存原生主表，分析报告和核验回执在本批 result 目录。[逐件回传与核对](../reports/documentation/20261118/h_history_benchmark/result/sync.json) · [核验](../reports/documentation/20261118/h_history_benchmark/result/check.json) · [分析](../reports/documentation/20261118/h_history_benchmark/result/report.zh.md)
+
+中文结果外审的七件送审 ZIP、完整 Markdown、回收回执及主审保留下来。核对存档 ZIP 与外发身份一致后，清理了两份临时 ZIP 和本次专用浏览器的 6 份页面及控制台副本。[精确附件与提交](../reports/documentation/20261118/h_history_benchmark/result/review/submission.json) · [回收与关闭](../reports/documentation/20261118/h_history_benchmark/result/review/recovery.json)
+
 ## 2026-11-25 英文条件开训与两端收尾
 
 Linux 英文独立部署为 `reports/documentation/20261119/vendorlink_shared_ffn/formal`。Windows 已回传待发布门、监听身份、现场观测、核验与主执行者处置。11:07:18 再核，12 份具名源码、范围与回执的 SHA-256 双端逐份一致，原监听仍在等待中文整批。活动监听 `workspace/scripts/once_wait.py` 在运行首笔更新后自行删除，Linux 留 `campaign/waiter_deleted.json`。18 份生产来源由待发布门绑定。中文原队列、官方预训练及两批正式证据均按原位置保管。[已部署的门内容](../reports/documentation/20261119/vendorlink_shared_ffn/start/gate.pending.json) · [现场身份](../reports/documentation/20261119/vendorlink_shared_ffn/start/armed_observation.json)

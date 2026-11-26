@@ -4,7 +4,7 @@ H/S评价补充（2026-11-02，已结案）：用户选择[方案A](../reports/s
 
 ## 当前合同入口
 
-中文源自六方法正式门。英文源自共享前馈层独立 Linux `formal/workspace/scripts` 的 18 份已核对生产文件，待发布门绑定这些文件、九个任务和既有对照。历史送审输入及一次性核验源码按对应保管记录查找。[英文门的冻结内容](../reports/documentation/20261119/vendorlink_shared_ffn/start/gate.pending.json) · [存储记录](STORAGE.zh.md)
+中文源自六方法正式门。英文源自共享前馈层独立 Linux `formal/workspace/scripts` 的 18 份生产文件。英文正式门已在原监听交接前发布并复用冻结内容。两批现场与完成状态由交接进入。[英文门的冻结内容](../reports/documentation/20261119/vendorlink_shared_ffn/start/gate.pending.json) · [英文终态](../reports/documentation/20261119/vendorlink_shared_ffn/result/observation_20261126.json) · [当前交接](AI_RESEARCH_HANDOFF.zh.md)
 
 英文 VendorLink FIT12 在 Dream 和 Agora 开放 BERT 最后一块的两层共享前馈变换，保留六群记忆与共享关系头。11 月 25 日 CUDA 资格和独立主审闭合后，用户授权中文整批结束且资源满足时自动开训。H 首两槽预留显存合计 10 GiB、可用主存 40 GiB、4 核、磁盘空闲 64 GiB，后续按原派发逻辑最多三槽。累计训练 102 h、GPU 核验和评分 4 h、辅助 4 h。H_SEQ、H_ER、H_full 每组三个 seed 完整后才盲评本组 dev，原学习、遗忘和保护条件决定下一组。V_SET 与 V_CLS 复用已开放聚合。[条件开训授权](../reports/documentation/20261119/vendorlink_shared_ffn/start/authorization.zh.md) · [Linux 监听实况](../reports/documentation/20261119/vendorlink_shared_ffn/start/armed_observation.json) · [阶段合同](../reports/documentation/20261119/vendorlink_shared_ffn/dispatch/scope.zh.md) · [原候选判据](../reports/documentation/20261119/vendorlink_shared_ffn/scope.zh.md) · [CUDA 资格](../reports/documentation/20261119/vendorlink_shared_ffn/gpu01/qualification.json)
 

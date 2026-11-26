@@ -1,0 +1,116 @@
+{
+  "observed": "2026-11-26T09:48:08+08:00",
+  "markers": {
+    "training_complete.json": "2026-11-25T23:30:29+08:00",
+    "generation/result.json": "2026-11-25T23:34:35+08:00",
+    "confirmation/all_blind_complete.json": "2026-11-26T03:22:52+08:00",
+    "confirmation/result.json": "2026-11-26T03:23:11+08:00",
+    "analysis/result.json": "2026-11-26T03:23:14+08:00",
+    "completion.json": "2026-11-26T03:23:14+08:00",
+    "failure.json": null
+  },
+  "terminal": {
+    "generation/result.json": {
+      "status": "GENERATED_VALIDATED_OWNERS_SEALED",
+      "groups": 120
+    },
+    "confirmation/result.json": {
+      "status": "ALL_54_BLIND_AND_SCORED",
+      "groups": 120,
+      "forwards": 12960
+    },
+    "analysis/result.json": {
+      "status": "SIX_METHOD_PAIRED_TABLE",
+      "metric": "raw MAP",
+      "unit": "fraction"
+    },
+    "completion.json": {
+      "status": "ALL_FORMAL_ACTIONS_COMPLETE"
+    }
+  },
+  "controller": {
+    "pid": 1072885,
+    "live": false
+  },
+  "training_attempts": {
+    "success": 54,
+    "first_attempt": 54,
+    "failures": 0
+  },
+  "training_by_method": {
+    "ER0.1_ref": {
+      "count": 9,
+      "all_first_attempt_released": true,
+      "seconds": 98180.00751924468
+    },
+    "LOGIT0.1_ref": {
+      "count": 9,
+      "all_first_attempt_released": true,
+      "seconds": 96550.86781066051
+    },
+    "H_trial3": {
+      "count": 9,
+      "all_first_attempt_released": true,
+      "seconds": 102985.03149210289
+    },
+    "FOREVER_group_fixed": {
+      "count": 9,
+      "all_first_attempt_released": true,
+      "seconds": 84186.34521571733
+    },
+    "ER_GCR_group_fixed": {
+      "count": 9,
+      "all_first_attempt_released": true,
+      "seconds": 116220.35130850831
+    },
+    "L2R_text_fixed": {
+      "count": 9,
+      "all_first_attempt_released": true,
+      "seconds": 993133.9303948209
+    }
+  },
+  "post": {
+    "generation": {
+      "success": true,
+      "released": true,
+      "seconds": 247.9284562561661,
+      "peak_gpu_bytes": 0,
+      "peak_rss_bytes": 612401152
+    },
+    "confirmation": {
+      "success": true,
+      "released": true,
+      "seconds": 13715.06105887983,
+      "peak_gpu_bytes": 2654994432,
+      "peak_rss_bytes": 4785946624
+    },
+    "analysis": {
+      "success": true,
+      "released": true,
+      "seconds": 2.050283510237932,
+      "peak_gpu_bytes": 0,
+      "peak_rss_bytes": 0
+    }
+  },
+  "settled_seconds": {
+    "training": 1491283,
+    "auxiliary": 17689,
+    "generation": 248,
+    "gpu": 13763,
+    "analysis": 3
+  },
+  "verification": {
+    "endpoints_checked_by_size": 162,
+    "raw_matrices_sha256_verified": 324,
+    "score_roles_in_manifests": 972,
+    "groups": 120,
+    "forwards": 12960,
+    "access_roles": [
+      "six_generation",
+      "six_blind_inference",
+      "six_joint_pairs"
+    ],
+    "max_raw_fraction_abs_discrepancy": 2.220446049250313e-16,
+    "analysis_sha256": "c297c642d5ee870ea012afe13f60158ff957838166a10875baf1d1006c1bce85"
+  }
+}

@@ -4,15 +4,15 @@
 
 ## 中文 trial3 H 与五基线的共同确认
 
-沿原控制器接续 54 条轨迹。若出现首次局部 CUDA OOM，保留首败和费用，健康槽继续派发。需对该身份及尝试登记具名恢复请求；原控制器核实旧 PID 退出、显存释放、资源和剩余预算足够后，原槽才从固定初态重试一次。训练收尾核对 54 个不同身份的成功回执、162 个端点及训练账。随后原队列生成一次共同的新 120 群，324 格的 raw、stage-cal、first-cal 盲评分齐全并核验后一次读取 pairs，owners 持续封存。原账按 720 累计小时结算，其中训练 700 小时。[六方法合同与故障处置](../reports/documentation/20261118/h_history_benchmark/scope.zh.md) · [正式门](../reports/documentation/20261118/h_history_benchmark/start/formal_gate.json)
+中文六方法训练、一次生成、盲评及配对分析已完成，原控制器已释放。54 条轨迹首试成功，162 个端点、324 个盲评格齐备。结果回传、独立核对、结果外审与主审均已完成。[冻结合同](../reports/documentation/20261118/h_history_benchmark/scope.zh.md) · [完整回执](../reports/documentation/20261118/h_history_benchmark/result/check.json) · [结果分析](../reports/documentation/20261118/h_history_benchmark/result/report.zh.md) · [外审与主审](../reports/documentation/20261118/h_history_benchmark/result/review/primary_disposition.zh.md)
 
-按 raw MAP 对每个基线列出 H 减基线的九个同顺序、同 seed 差值及均值，以百分点报告。ΔF 为负表示遗忘较少，ΔO 为正表示旧域最终更好。同时报告 A_acq、N、Z 和三域最终均值，保留正、零、负结果。用户已决定按实测差值出表，未设最低提升或显著性入表门槛。整批结束后核实末笔结算与进程释放。[正式分析口径](../reports/documentation/20261118/h_history_benchmark/scope.zh.md#一批新群与一次开放) · [现场与排期](AI_RESEARCH_HANDOFF.zh.md#中文-trial3-h-与五基线的共同确认)
+写作时沿用预定 raw MAP 配对表。对五个基线分别列九个实测差值与均值，保留全部取得及遗忘反例。新 120 群的 owners 保持封存。[正式分析口径](../reports/documentation/20261118/h_history_benchmark/scope.zh.md#一批新群与一次开放) · [逐配对结果](../reports/documentation/20261118/h_history_benchmark/result/report.zh.md#五组逐配对结果)
 
 ## VendorLink账号监督：FIT12共同协议后续
 
 四组训练、开发评价、结果外审及主审已结案。撰写结果时分别引用同结构 ER、SEQ、外部两读取器和预指定的原无适配器 ER。Dream 同时报告取得、遗忘与末态。该批没有待接续训练或确认。[实测分析](../reports/documentation/20261118/vendorlink_market_training/result/report.zh.md) · [结果主审](../reports/documentation/20261118/vendorlink_market_training/result/review/primary_disposition.zh.md)
 
-英文共享前馈候选已获条件开训授权。下一步由 Linux 上的原监听等待中文整批结算与释放，按首两槽显存、主存、CPU、磁盘准入开放 H_SEQ 的 seed 51/52/53。看到首笔优化更新后核对自删回执。H_SEQ、H_ER、H_full 各组三条训练及盲评分齐全才分析，按原组门决定后续投入。V_SET、V_CLS 使用上批已开放聚合，confirm 封存。[条件开训授权](../reports/documentation/20261119/vendorlink_shared_ffn/start/authorization.zh.md) · [Linux 监听实况](../reports/documentation/20261119/vendorlink_shared_ffn/start/armed_observation.json) · [候选判据](../reports/documentation/20261119/vendorlink_shared_ffn/scope.zh.md) · [分阶段合同](../reports/documentation/20261119/vendorlink_shared_ffn/dispatch/scope.zh.md)
+英文共享前馈候选完成 H_SEQ 的三条训练、盲评与 dev 分析，按冻结门返回 `STOP_LEARNING`。Dream 净学均值 2.28 个百分点，低于 4.00。H_ER、H_full 依门未派发，confirm 继续封存。[终态及判据](../reports/documentation/20261119/vendorlink_shared_ffn/result/observation_20261126.json) · [分阶段合同](../reports/documentation/20261119/vendorlink_shared_ffn/dispatch/scope.zh.md)
 
 已结案的四组合同要求 Full 相对同结构 ER 的少忘与旧域末态增益各至少 2 个百分点，并同时通过两旧域末态及新域取得、净学习和稳定性保护。遗忘压力、Full 对 H_SEQ 的保持和外部 VendorLink 两读取器分别判断。按训练 111 h、核验与评分 5 h、辅助 4 h 分桶。confirm 保持封存。[冻结比较、顺序和开训排程](../reports/documentation/20261118/vendorlink_market_training/proposal.zh.md)
 
