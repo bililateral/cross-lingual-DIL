@@ -1,8 +1,14 @@
 # 科研文件存储与恢复
 
+## 2026-11-26 中文六方法与英文共享前馈权重清理
+
+10:19:33 按用户授权完成 Linux 两批定向权重清理。中文删除 162 份推理端点，共 211,365,232,287 字节；英文删除 H_SEQ 三个 seed 的 12 份阶段端点、3 份共享编码器和 6 份带参数的适配器归档，共 1,435,805,598 字节。183 个原路径合计 212,801,037,885 字节，文件系统实测释放约 198.19 GiB。Windows 核查两个实验目录和五份审查压缩包，权重候选为零。[逐件身份](../reports/maintenance/20261126/completed_benchmark_weights/inventory.json) · [实际删除及复核](../reports/maintenance/20261126/completed_benchmark_weights/receipt.json) · [双端 SFTP 核对](../reports/maintenance/20261126/completed_benchmark_weights/sync.json)
+
+英文适配器归档中的六份路由 JSON 按原字节保留，三份空适配器归档保留。中文 144 份记忆继续保管。4,427 条原有非目标路径的大小等元数据保持一致，正式完成、评分、分析、访问及费用证据的 SHA-256 均一致。保留冻结参数身份与运行证据用于复核，SHA-256 无法恢复模型参数。大清理到期日沿用原记录。
+
 ## 2026-11-26 中文六方法正式结果回传
 
-Windows 具名 SFTP 取回 7 份正式汇总、训练与后处理回执及预算，合计 110,294 字节，逐份核对大小和 SHA-256。Linux 保管 162 个端点、评分角色、组级指标、正文和标签载荷。owners 沿原封存约定保存。Windows 对应运行相对路径保存原生主表，分析报告和核验回执在本批 result 目录。[逐件回传与核对](../reports/documentation/20261118/h_history_benchmark/result/sync.json) · [核验](../reports/documentation/20261118/h_history_benchmark/result/check.json) · [分析](../reports/documentation/20261118/h_history_benchmark/result/report.zh.md)
+Windows 具名 SFTP 取回 7 份正式汇总、训练与后处理回执及预算，合计 110,294 字节，逐份核对大小和 SHA-256。回传时 Linux 保管 162 个端点、评分角色、组级指标、正文和标签载荷，端点的后续清理见上节。owners 沿原封存约定保存。Windows 对应运行相对路径保存原生主表，分析报告和核验回执在本批 result 目录。[逐件回传与核对](../reports/documentation/20261118/h_history_benchmark/result/sync.json) · [核验](../reports/documentation/20261118/h_history_benchmark/result/check.json) · [分析](../reports/documentation/20261118/h_history_benchmark/result/report.zh.md)
 
 中文结果外审的七件送审 ZIP、完整 Markdown、回收回执及主审保留下来。核对存档 ZIP 与外发身份一致后，清理了两份临时 ZIP 和本次专用浏览器的 6 份页面及控制台副本。[精确附件与提交](../reports/documentation/20261118/h_history_benchmark/result/review/submission.json) · [回收与关闭](../reports/documentation/20261118/h_history_benchmark/result/review/recovery.json)
 

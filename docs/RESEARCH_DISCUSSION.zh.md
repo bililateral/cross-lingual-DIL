@@ -1,5 +1,9 @@
 # 训练期间的科研流程与需求讨论
 
+## 2026-11-26 两批已完成实验的模型权重删除
+
+用户明确要求删除英文共享前馈本次正式实验与中文六方法本批实验产生的模型权重，并及时更新项目进度记录。实际清理范围由两批完成回执和逐件身份确定，复查两端及关联进程后执行。中文记忆、英文无参数的路由元数据和两个批次的结果证据继续保管。[实际清单和处置](../reports/maintenance/20261126/completed_benchmark_weights/receipt.json)
+
 ## 2026-11-26 中文六方法结果回传与一次外审
 
 用户要求同步并仔细分析已完成的中文六方法结果，并核对英文共享前馈进展。中文原生汇总与回执按具名清单回传。用户明确答复“允许这份结果包外审”，对应 28,976 字节的七文件 ZIP。该包按许可通过本地 Playwright MCP 一次提交网页 GPT-6 Pro，完整回收并独立处置。[回传核验](../reports/documentation/20261118/h_history_benchmark/result/sync.json) · [具体包与授权](../reports/documentation/20261118/h_history_benchmark/result/review/submission.json) · [外审后主审](../reports/documentation/20261118/h_history_benchmark/result/review/primary_disposition.zh.md)

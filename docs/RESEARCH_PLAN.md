@@ -4,7 +4,7 @@
 
 ## 中文 trial3 H 与五基线的共同确认
 
-中文六方法训练、一次生成、盲评及配对分析已完成，原控制器已释放。54 条轨迹首试成功，162 个端点、324 个盲评格齐备。结果回传、独立核对、结果外审与主审均已完成。[冻结合同](../reports/documentation/20261118/h_history_benchmark/scope.zh.md) · [完整回执](../reports/documentation/20261118/h_history_benchmark/result/check.json) · [结果分析](../reports/documentation/20261118/h_history_benchmark/result/report.zh.md) · [外审与主审](../reports/documentation/20261118/h_history_benchmark/result/review/primary_disposition.zh.md)
+中文六方法训练、一次生成、盲评及配对分析已完成，原控制器已释放。54 条轨迹首试成功，162 个端点、324 个盲评格齐备。结果回传、独立核对、结果外审与主审均已完成。[冻结合同](../reports/documentation/20261118/h_history_benchmark/scope.zh.md) · [完整回执](../reports/documentation/20261118/h_history_benchmark/result/check.json) · [结果分析](../reports/documentation/20261118/h_history_benchmark/result/report.zh.md) · [外审与主审](../reports/documentation/20261118/h_history_benchmark/result/review/primary_disposition.zh.md) 训练权重已按授权清理，后续写作引用保留的原生汇总和核验材料。[权重保管](../reports/maintenance/20261126/completed_benchmark_weights/receipt.json)
 
 写作时沿用预定 raw MAP 配对表。对五个基线分别列九个实测差值与均值，保留全部取得及遗忘反例。新 120 群的 owners 保持封存。[正式分析口径](../reports/documentation/20261118/h_history_benchmark/scope.zh.md#一批新群与一次开放) · [逐配对结果](../reports/documentation/20261118/h_history_benchmark/result/report.zh.md#五组逐配对结果)
 
@@ -12,7 +12,7 @@
 
 四组训练、开发评价、结果外审及主审已结案。撰写结果时分别引用同结构 ER、SEQ、外部两读取器和预指定的原无适配器 ER。Dream 同时报告取得、遗忘与末态。该批没有待接续训练或确认。[实测分析](../reports/documentation/20261118/vendorlink_market_training/result/report.zh.md) · [结果主审](../reports/documentation/20261118/vendorlink_market_training/result/review/primary_disposition.zh.md)
 
-英文共享前馈候选完成 H_SEQ 的三条训练、盲评与 dev 分析，按冻结门返回 `STOP_LEARNING`。Dream 净学均值 2.28 个百分点，低于 4.00。H_ER、H_full 依门未派发，confirm 继续封存。[终态及判据](../reports/documentation/20261119/vendorlink_shared_ffn/result/observation_20261126.json) · [分阶段合同](../reports/documentation/20261119/vendorlink_shared_ffn/dispatch/scope.zh.md)
+英文共享前馈候选完成 H_SEQ 的三条训练、盲评与 dev 分析，按冻结门返回 `STOP_LEARNING`。Dream 净学均值 2.28 个百分点，低于 4.00。H_ER、H_full 依门未派发，confirm 继续封存。[终态及判据](../reports/documentation/20261119/vendorlink_shared_ffn/result/observation_20261126.json) · [分阶段合同](../reports/documentation/20261119/vendorlink_shared_ffn/dispatch/scope.zh.md) 实际生成的 H_SEQ 权重已清理，dev 结果和阶段裁决仍按原回执引用。[权重保管](../reports/maintenance/20261126/completed_benchmark_weights/receipt.json)
 
 已结案的四组合同要求 Full 相对同结构 ER 的少忘与旧域末态增益各至少 2 个百分点，并同时通过两旧域末态及新域取得、净学习和稳定性保护。遗忘压力、Full 对 H_SEQ 的保持和外部 VendorLink 两读取器分别判断。按训练 111 h、核验与评分 5 h、辅助 4 h 分桶。confirm 保持封存。[冻结比较、顺序和开训排程](../reports/documentation/20261118/vendorlink_market_training/proposal.zh.md)
 
